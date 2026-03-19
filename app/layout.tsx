@@ -15,7 +15,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Nasreen Ara — Kiran Bedi Awardee | Award-Winning Dietician",
+  title: "Nasreen Ara — Kiran Bedi Awardee | University Gold Medalist",
   description:
     "Kiran Bedi Awardee & Gold Medalist Dietician. 10+ years, 1500+ clients. Online & in-person consultations at Noida.",
 };
